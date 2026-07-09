@@ -1,0 +1,62 @@
+{
+  "app/database.py": {
+    "mtime": 1783606080.688123,
+    "ast_hash": "ffb9cc0c130721884d9eab3eb15623e5",
+    "semantic_hash": "ffb9cc0c130721884d9eab3eb15623e5"
+  },
+  "app/dependencies.py": {
+    "mtime": 1783450451.5042512,
+    "ast_hash": "6c5221c933e47743dc7a43fb813f1144",
+    "semantic_hash": "6c5221c933e47743dc7a43fb813f1144"
+  },
+  "app/main.py": {
+    "mtime": 1783451251.3332348,
+    "ast_hash": "a87e8cf9a8286861173459b145cadd91",
+    "semantic_hash": "a87e8cf9a8286861173459b145cadd91"
+  },
+  "app/models.py": {
+    "mtime": 1783607630.2076602,
+    "ast_hash": "1f1b6fadb27ca6c6bd84daf9e759fa20",
+    "semantic_hash": "1f1b6fadb27ca6c6bd84daf9e759fa20"
+  },
+  "app/router/customers.py": {
+    "mtime": 1783606836.230744,
+    "ast_hash": "8570b5539aaf0e1205c057edce160268",
+    "semantic_hash": "8570b5539aaf0e1205c057edce160268"
+  },
+  "app/router/products.py": {
+    "mtime": 1783451615.4821925,
+    "ast_hash": "21a6cb48eff551cea1f133a6f41732c5",
+    "semantic_hash": "21a6cb48eff551cea1f133a6f41732c5"
+  },
+  "app/schemas.py": {
+    "mtime": 1783607146.3658018,
+    "ast_hash": "5bf126063f2046a2bcfa901c136b90dd",
+    "semantic_hash": "5bf126063f2046a2bcfa901c136b90dd"
+  },
+  "dashboard/streamlit_app.py": {
+    "mtime": 1783419927.249342,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "app/router/inquiries.py": {
+    "mtime": 1783532011.8820157,
+    "ast_hash": "68a11da070881b000b02d26d11cf1995",
+    "semantic_hash": "68a11da070881b000b02d26d11cf1995"
+  },
+  "create_tables.py": {
+    "mtime": 1783524144.445163,
+    "ast_hash": "3c9b2a11315fa60f0d663b16bc8e78d1",
+    "semantic_hash": "3c9b2a11315fa60f0d663b16bc8e78d1"
+  },
+  "README.md": {
+    "mtime": 1783336418.523423,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "requirements.txt": {
+    "mtime": 1783335503.5460155,
+    "ast_hash": "84cafb4ed634e00b5e593ab6c193aa41",
+    "semantic_hash": "84cafb4ed634e00b5e593ab6c193aa41"
+  }
+}

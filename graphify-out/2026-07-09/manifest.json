@@ -1,0 +1,42 @@
+{
+  "app/database.py": {
+    "mtime": 1783451877.9881644,
+    "ast_hash": "4589a77dfa029e9967119f9853b67ef5",
+    "semantic_hash": "4589a77dfa029e9967119f9853b67ef5"
+  },
+  "app/dependencies.py": {
+    "mtime": 1783450451.5042512,
+    "ast_hash": "6c5221c933e47743dc7a43fb813f1144",
+    "semantic_hash": "6c5221c933e47743dc7a43fb813f1144"
+  },
+  "app/main.py": {
+    "mtime": 1783451251.3332348,
+    "ast_hash": "a87e8cf9a8286861173459b145cadd91",
+    "semantic_hash": "a87e8cf9a8286861173459b145cadd91"
+  },
+  "app/models.py": {
+    "mtime": 1783424970.2526329,
+    "ast_hash": "693d29c941c64ff81bc7bd25350f15ce",
+    "semantic_hash": "693d29c941c64ff81bc7bd25350f15ce"
+  },
+  "app/router/customers.py": {
+    "mtime": 1783451214.5439265,
+    "ast_hash": "25a869c85867b1925d88b9451ebeec4a",
+    "semantic_hash": "25a869c85867b1925d88b9451ebeec4a"
+  },
+  "app/router/products.py": {
+    "mtime": 1783451615.4821925,
+    "ast_hash": "21a6cb48eff551cea1f133a6f41732c5",
+    "semantic_hash": "21a6cb48eff551cea1f133a6f41732c5"
+  },
+  "app/schemas.py": {
+    "mtime": 1783449958.8372715,
+    "ast_hash": "f794b499a4a9b97a856dd3b643342c28",
+    "semantic_hash": "f794b499a4a9b97a856dd3b643342c28"
+  },
+  "dashboard/streamlit_app.py": {
+    "mtime": 1783419927.249342,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  }
+}
